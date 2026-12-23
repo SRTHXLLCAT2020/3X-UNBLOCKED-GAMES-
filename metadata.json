@@ -1,0 +1,6 @@
+{
+  "name": "3X Unblocked Games",
+  "description": "PLAY MORE. GAME ON. 100% free browser gaming platform with 2,570 playable games (200+ per category) covering Cars, Fun, Survival, Shootout, Missions, Sports, and more — zero sign-up required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
